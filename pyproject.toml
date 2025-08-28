@@ -1,0 +1,13 @@
+[project]
+name = "ai-photo-customization-appv2"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "rembg>=2.0.57",
+    "Pillow",
+    "numba>=0.60.0",
+    "llvmlite>=0.43.0",
+    "onnxruntime>=1.22.1",
+]
