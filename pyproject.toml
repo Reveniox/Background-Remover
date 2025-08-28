@@ -10,4 +10,5 @@ dependencies = [
     "numba>=0.60.0",
     "llvmlite>=0.43.0",
     "onnxruntime>=1.22.1",
+    "streamlit>=1.49.0",
 ]
